@@ -1,0 +1,29 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+  mail:
+    host: smtp.mailersend.net
+    username: MS_rpsgk3@test-nrw7gymkonkg2k8e.mlsender.net
+
+
+jwt:
+  expiration-minutes: 1000
+
+nginx:
+  require-proxy: false
+
+app:
+  email:
+    url: "http://localhost:8080"
+  rate-limit:
+    ip:
+      apply-limit: false
+  web-socket:
+    allowed-origins:
+      - "http://localhost:8080"
+
+logging:
+  level:
+    com.blue.app: DEBUG

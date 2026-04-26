@@ -1,0 +1,24 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: validate
+
+  mail:
+    host: smtp.mailersend.net
+    username: MS_rpsgk3@test-nrw7gymkonkg2k8e.mlsender.net
+
+jwt:
+  expiration-minutes: 15
+
+nginx:
+  require-proxy: true
+
+app:
+  email:
+    url: "https://app.blue.com"
+  rate-limit:
+    ip:
+      apply-limit: true
+  web-socket:
+    allowed-origins:
+      - "web domain???"
